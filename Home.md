@@ -434,3 +434,9 @@ class LogsStatusCodes(LogsMenu):
     )
     grid = Grid(Row(Column(BoxLogsLinks(), BoxLogsStatusCodes())))
 ```
+
+Crumbs are concatenated through inheritance and the navigation bar will look like this:
+
+![capture du 2016-09-01 11-22-52](https://cloud.githubusercontent.com/assets/3999221/18162464/dea5791e-7036-11e6-80c7-d81c074050fb.png)
+
+**Please note that grids are not concatenated.**
